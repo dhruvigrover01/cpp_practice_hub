@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Practice Hub - Programming Examples & Exercises</title>
+    <link rel="stylesheet" href="index.css">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GC7MJYGS5P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-GC7MJYGS5P');
+</script>
+    <!-- Google Adsense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6674479793213340"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo" onclick="showPage('home')">C++ Practice Hub</div>
+                <nav>
+                    <ul>
+                        <li><a onclick="showPage('home')">Home</a></li>
+                        <li><a href="exercises.html">Exercises</a></li>
+                        <li><a onclick="showPage('tutorials')">Tutorials</a></li>
+                        <li><a onclick="showPage('about')">About</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <section class="hero">
+            <div class="container">
+                <h1>Master C++ Programming</h1>
+                <p>Practice with 150+ exercises, examples, and solutions for beginners to advanced programmers</p>
+                <a class="cta-button" href="exercises.html">Start Practicing Now</a>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="stats">
+                <div class="stat-item">
+                    <h3>250+</h3>
+                    <p>Programming Examples</p>
+                </div>
+                <div class="stat-item">
+                    <h3>12</h3>
+                    <p>Categories</p>
+                </div>
+                <div class="stat-item">
+                    <h3>1000+</h3>
+                    <p>Students Learning</p>
+                </div>
+            </div>
+
+            <!-- Progress Dashboard -->
+            <div class="progress-dashboard">
+                <h2>📊 Your Progress</h2>
+                <div class="dashboard-stats">
+                    <div class="dashboard-card">
+                        <div class="dashboard-icon">✓</div>
+                        <div class="dashboard-info">
+                            <h3 id="homeTotalSolved">0</h3>
+                            <p>Problems Solved</p>
+                        </div>
+                    </div>
+                    <div class="dashboard-card">
+                        <div class="dashboard-icon">⏱</div>
+                        <div class="dashboard-info">
+                            <h3 id="homeTotalAttempted">0</h3>
+                            <p>Problems Attempted</p>
+                        </div>
+                    </div>
+                    <div class="dashboard-card">
+                        <div class="dashboard-icon">🎯</div>
+                        <div class="dashboard-info">
+                            <h3 id="homeCompletionRate">0%</h3>
+                            <p>Completion Rate</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="category-progress">
+                    <h3>Progress by Category</h3>
+                    <div id="categoryProgressList" class="category-progress-list">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Structured Learning</h3>
+                    <p>Organized exercises from basic to advanced level with clear progression path</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💡</div>
+                    <h3>Detailed Solutions</h3>
+                    <p>Complete code solutions with step-by-step explanations for better understanding</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Practice Focused</h3>
+                    <p>Hands-on coding exercises to build your programming skills through practice</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tutorials Page -->
+    <div id="tutorials" class="page">
+        <div class="container">
+            <div class="exercises-header">
+                <h1>C++ Tutorials</h1>
+                <p>Coming Soon! Comprehensive tutorials to learn C++ from scratch</p>
+            </div>
+            <div class="about-content">
+                <h2>What's Coming</h2>
+                <p>We're preparing comprehensive C++ tutorials covering:</p>
+                <ul>
+                    <li>Basic syntax and data types</li>
+                    <li>Control structures and loops</li>
+                    <li>Functions and scope</li>
+                    <li>Object-oriented programming</li>
+                    <li>Memory management</li>
+                    <li>Standard Template Library (STL)</li>
+                    <li>Advanced topics and best practices</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Page -->
+    <div id="about" class="page">
+        <div class="container">
+            <div class="exercises-header">
+                <h1>About C++ Practice Hub</h1>
+                <p>Your go-to platform for mastering C++ programming through hands-on practice</p>
+            </div>
+            
+            <div class="about-content">
+                <h2>Our Mission</h2>
+                <p>C++ Practice Hub is dedicated to providing a comprehensive platform for learning and mastering C++ programming. We believe that the best way to learn programming is through practice, and our carefully curated collection of exercises helps students progress from basic concepts to advanced programming techniques.</p>
+
+                <h2>Why Choose Us?</h2>
+                <p>Our platform offers structured learning with exercises organized by difficulty and topic. Each exercise comes with detailed solutions and explanations to help you understand not just what to write, but why it works. Whether you're a complete beginner or looking to sharpen your skills, we have something for everyone.</p>
+
+                <h2>Features</h2>
+                <ul>
+                    <li>150+ carefully crafted programming exercises</li>
+                    <li>Organized by categories and difficulty levels</li>
+                    <li>Complete solutions with detailed explanations</li>
+                    <li>Interactive learning experience</li>
+                    <li>Progress tracking and skill assessment</li>
+                    <li>Regular updates with new content</li>
+                </ul>
+
+                <h2>Get Started</h2>
+                <p>Ready to begin your C++ journey? Head over to our exercises page and start with the basics. Remember, consistent practice is key to mastering programming!</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 C++ Practice Hub. Master programming one exercise at a time.</p>
+        </div>
+    </footer>
+
+    <script src="progress.js"></script>
+    <script src="index.js"></script>
+    <script>
+        // Update home page progress dashboard
+        function updateHomeDashboard() {
+            if (typeof ProgressTracker === 'undefined') return;
+            
+            const stats = ProgressTracker.getOverallStats();
+            const totalExercises = 250; // Update this based on actual count
+            const completionRate = Math.round((stats.totalSolved / totalExercises) * 100);
+            
+            document.getElementById('homeTotalSolved').textContent = stats.totalSolved;
+            document.getElementById('homeTotalAttempted').textContent = stats.totalAttempted;
+            document.getElementById('homeCompletionRate').textContent = completionRate + '%';
+        }
+        
+        // Initialize dashboard on page load
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', updateHomeDashboard);
+        } else {
+            updateHomeDashboard();
+        }
+    </script>
+    <!-- Vercel Analytics -->
+    <script>
+        import { inject } from '@vercel/analytics';
+        inject();
+    </script>
+    <script type="module" src="/analytics.js"></script>
+</body>
+</html>
